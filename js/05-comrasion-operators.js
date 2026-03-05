@@ -14,3 +14,18 @@
 
 console.log(true > 5);
 console.log(Number(true));
+
+/*
+ * Оператори рівенства (== та ===) та нерівенства (!= та !==)
+ * ✅ «Завжди використовуємо сувору рівність (===) і нерівність (!==)»
+ */
+
+
+
+// const isEqual = 5 == 5;
+// const isEqual = 5 == '5';
+// const isEqual = '0' == 0;
+// const isEqual = false == 0;
+const isEqual = 1 === true;
+
+console.log(isEqual);
